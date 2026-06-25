@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pandas
+requests
+python-docx
+pypdf
+pillow
+streamlit
+python-dotenv
+python-multipart
